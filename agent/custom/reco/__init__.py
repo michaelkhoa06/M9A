@@ -3,6 +3,7 @@ from importlib import import_module
 RECO_MODULES = (
     "general",
     "bank",
+    "event_shop",
     "activity",
     "auto_promotion",
     "auto_trail",
@@ -12,7 +13,7 @@ RECO_MODULES = (
     "syndrome_of_silence",
     "sos_node_template",
     "critter_crash",
-    "huawei_close_ad",
+    "close_ad",
 )
 
 

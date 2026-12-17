@@ -175,23 +175,7 @@
             }
         },
         "next": [
-            "ResetReturnMain"
-        ]
-    },
-    "ResetReturnMain": {
-        "action": {
-            "type": "Custom",
-            "param": {
-                "custom_action": "NodeOverride",
-                "custom_action_param": {
-                    "ReturnMain": {
-                        "enabled": true
-                    }
-                }
-            }
-        },
-        "next": [
-            "ReturnMain"
+            "NavigateHome"
         ]
     },
     "LimboStageRightest": {
@@ -957,8 +941,7 @@
                     50
                 ]
             }
-        },
-        "post_wait_freezes": 100
+        }
     },
     "LimboAwards1~4": {
         "desc": "深眠片段·Ⅰ~Ⅳ领取奖励",
